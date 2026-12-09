@@ -1,6 +1,6 @@
-# Ivan Picó — Personal Website
+# Personal Website
 
-This repository hosts the personal website for Ivan Picó.
+This repository hosts the personal website (www.ivanpico.com).
 
 What I did
 - Replaced the repository content with the website files from `/Volumes/web/ivanpico_website`.
@@ -23,5 +23,3 @@ git push --force origin master
 Notes
 - If you need a small edit or SEO updates, edit files in this repository and push to `master`.
 - If you want the site served from a different branch (e.g. `gh-pages`), let me know.
-
-Contact: ivan.pico.martin@gmail.com

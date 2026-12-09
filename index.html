@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ivan Picó | Technical Project Manager</title>
+    <title>Ivan Picó | Project Manager Técnico</title>
 
     <meta name="description"
-        content="Ivan Picó - Technical Project Manager leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.">
+        content="Ivan Picó - Project Manager Técnico que utiliza automatización con IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo impulsados por IA.">
 
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -134,6 +134,17 @@
 
         .linkedin-link {
             font-size: 21px !important;
+        }
+
+        .language-selector {
+            padding: 6px 8px;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            background: white;
+            color: #555;
+            font: inherit;
+            font-size: 13px;
+            cursor: pointer;
         }
 
         /* =========================
@@ -594,24 +605,29 @@
             <div class="nav-links">
 
                 <a href="#about">
-                    About
+                    <span data-i18n="navAbout">Sobre mí</span>
                 </a>
 
                 <a href="#expertise">
-                    Expertise
+                    <span data-i18n="navExpertise">Especialidades</span>
                 </a>
 
                 <a href="#experience">
-                    Experience
+                    <span data-i18n="navExperience">Experiencia</span>
                 </a>
 
                 <a href="#how-i-work">
-                    How I Work
+                    <span data-i18n="navHow">Cómo trabajo</span>
                 </a>
 
                 <a href="#contact">
-                    Contact
+                    <span data-i18n="navContact">Contacto</span>
                 </a>
+
+                <select id="language-selector" class="language-selector" aria-label="Seleccionar idioma">
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                </select>
 
                 <a
                     href="https://www.linkedin.com/in/ivanpico"
@@ -647,30 +663,26 @@
 
                         <i class="fas fa-project-diagram"></i>
 
-                        Technical Project Manager
+                        <span data-i18n="eyebrow">Project Manager Técnico</span>
 
                     </div>
 
 
                     <h1>
-                        Technical Project Manager
+                        <span data-i18n="heroHeading">Project Manager Técnico</span>
                     </h1>
 
 
                     <div class="hero-title">
 
-                        Leveraging AI-driven automation to streamline
-                        PM tasks, increase productivity, and design
-                        AI-powered workflows.
+                        <span data-i18n="heroTitle">Utilizo automatización impulsada por IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo con IA.</span>
 
                     </div>
 
 
                     <p class="hero-description">
 
-                        I manage project planning, delivery, risks and
-                        dependencies while coordinating business and
-                        technical teams throughout the project lifecycle.
+                        <span data-i18n="heroDescription">Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida del proyecto.</span>
 
                     </p>
 
@@ -681,7 +693,7 @@
                             href="#experience"
                             class="button button-primary">
 
-                            Current experience
+                            <span data-i18n="currentExperience">Experiencia actual</span>
 
                             <i class="fas fa-arrow-down"></i>
 
@@ -718,7 +730,7 @@
             <div class="container">
 
                 <div class="section-label">
-                    About
+                    <span data-i18n="aboutLabel">Sobre mí</span>
                 </div>
 
 
@@ -728,8 +740,7 @@
 
                         <h2 class="section-title">
 
-                            Project Management
-                            with a technical mindset.
+                            <span data-i18n="aboutTitle">Gestión de proyectos con mentalidad técnica.</span>
 
                         </h2>
 
@@ -740,30 +751,21 @@
 
                         <p>
 
-                            Technical Project Manager leveraging
-                            AI-driven automation to streamline PM tasks,
-                            increase productivity, and design
-                            AI-powered workflows.
+                            <span data-i18n="aboutP1">Project Manager Técnico que utiliza automatización impulsada por IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo con IA.</span>
 
                         </p>
 
 
                         <p>
 
-                            I actively explore and apply AI to automate
-                            repetitive management activities, improve
-                            workflows and help make Project Management
-                            more efficient.
+                            <span data-i18n="aboutP2">Exploro y aplico activamente la IA para automatizar actividades de gestión repetitivas, mejorar flujos de trabajo y hacer la gestión de proyectos más eficiente.</span>
 
                         </p>
 
 
                         <p>
 
-                            I manage project planning, delivery, risks
-                            and dependencies while coordinating business
-                            and technical teams throughout the project
-                            lifecycle.
+                            <span data-i18n="aboutP3">Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida del proyecto.</span>
 
                         </p>
 
@@ -785,12 +787,12 @@
             <div class="container">
 
                 <div class="section-label">
-                    Expertise
+                    <span data-i18n="expertiseLabel">Especialidades</span>
                 </div>
 
 
                 <h2 class="section-title">
-                    What I focus on
+                    <span data-i18n="expertiseTitle">En qué me centro</span>
                 </h2>
 
 
@@ -806,14 +808,12 @@
                         </div>
 
                         <h3>
-                            Project Management
+                            <span data-i18n="card1Title">Gestión de proyectos</span>
                         </h3>
 
                         <p>
 
-                            Planning, delivery, risks, dependencies
-                            and coordination throughout the project
-                            lifecycle.
+                            <span data-i18n="card1Text">Planificación, entrega, riesgos, dependencias y coordinación durante todo el ciclo de vida del proyecto.</span>
 
                         </p>
 
@@ -829,13 +829,12 @@
                         </div>
 
                         <h3>
-                            Technical Coordination
+                            <span data-i18n="card2Title">Coordinación técnica</span>
                         </h3>
 
                         <p>
 
-                            Connecting business requirements with
-                            technical teams, stakeholders and delivery.
+                            <span data-i18n="card2Text">Conexión de requisitos de negocio con equipos técnicos, partes interesadas y la entrega.</span>
 
                         </p>
 
@@ -851,13 +850,12 @@
                         </div>
 
                         <h3>
-                            Technical Governance
+                            <span data-i18n="card3Title">Gobernanza técnica</span>
                         </h3>
 
                         <p>
 
-                            Following dependencies, responsibilities,
-                            risks, incidents and project evolution.
+                            <span data-i18n="card3Text">Seguimiento de dependencias, responsabilidades, riesgos, incidencias y evolución del proyecto.</span>
 
                         </p>
 
@@ -873,14 +871,12 @@
                         </div>
 
                         <h3>
-                            AI Automation
+                            <span data-i18n="card4Title">Automatización con IA</span>
                         </h3>
 
                         <p>
 
-                            Exploring AI-driven workflows to automate
-                            repetitive PM activities and improve
-                            productivity.
+                            <span data-i18n="card4Text">Exploración de flujos de trabajo impulsados por IA para automatizar actividades repetitivas y mejorar la productividad.</span>
 
                         </p>
 
@@ -903,20 +899,18 @@
             <div class="container">
 
                 <div class="section-label">
-                    Experience
+                    <span data-i18n="experienceLabel">Experiencia</span>
                 </div>
 
 
                 <h2 class="section-title">
-                    Technical Project Management
+                    <span data-i18n="experienceTitle">Gestión técnica de proyectos</span>
                 </h2>
 
 
                 <p class="experience-intro">
 
-                    Managing complex digital initiatives by connecting
-                    business objectives, technical teams and delivery
-                    throughout the project lifecycle.
+                    <span data-i18n="experienceIntro">Gestión de iniciativas digitales complejas, conectando objetivos de negocio, equipos técnicos y entrega durante todo el ciclo de vida del proyecto.</span>
 
                 </p>
 
@@ -936,16 +930,13 @@
 
 
                         <h3>
-                            Project Planning & Delivery
+                            <span data-i18n="planningTitle">Planificación y entrega de proyectos</span>
                         </h3>
 
 
                         <p>
 
-                            Coordinating project planning and delivery
-                            across multiple teams, adapting plans as
-                            technical dependencies and project
-                            constraints evolve.
+                            <span data-i18n="planningText">Coordinación de la planificación y entrega de proyectos entre varios equipos, adaptando los planes a medida que evolucionan las dependencias técnicas y las restricciones del proyecto.</span>
 
                         </p>
 
@@ -953,28 +944,23 @@
                         <ul>
 
                             <li>
-                                Coordinate delivery planning and
-                                project milestones.
+                                <span data-i18n="planningLi1">Coordinar la planificación de entregas y los hitos del proyecto.</span>
                             </li>
 
                             <li>
-                                Track committed dates and delivery
-                                dependencies.
+                                <span data-i18n="planningLi2">Hacer seguimiento de fechas comprometidas y dependencias de entrega.</span>
                             </li>
 
                             <li>
-                                Identify gaps, risks and impacts on
-                                project timelines.
+                                <span data-i18n="planningLi3">Identificar brechas, riesgos e impactos en los plazos del proyecto.</span>
                             </li>
 
                             <li>
-                                Re-plan delivery when dependencies or
-                                technical constraints change.
+                                <span data-i18n="planningLi4">Replanificar las entregas cuando cambien las dependencias o restricciones técnicas.</span>
                             </li>
 
                             <li>
-                                Maintain visibility of project
-                                progress and pending actions.
+                                <span data-i18n="planningLi5">Mantener visibilidad sobre el progreso del proyecto y las acciones pendientes.</span>
                             </li>
 
                         </ul>
@@ -994,15 +980,13 @@
 
 
                         <h3>
-                            Technical Coordination & Governance
+                            <span data-i18n="governanceTitle">Coordinación técnica y gobernanza</span>
                         </h3>
 
 
                         <p>
 
-                            Acting as a connection point between
-                            business, UX, architecture, development,
-                            vendors and service teams.
+                            <span data-i18n="governanceText">Como punto de conexión entre negocio, UX, arquitectura, desarrollo, proveedores y equipos de servicio.</span>
 
                         </p>
 
@@ -1010,33 +994,27 @@
                         <ul>
 
                             <li>
-                                Coordinate business and technical
-                                stakeholders.
+                                <span data-i18n="governanceLi1">Coordinar a las partes interesadas de negocio y técnicas.</span>
                             </li>
 
                             <li>
-                                Manage cross-team technical and
-                                functional dependencies.
+                                <span data-i18n="governanceLi2">Gestionar dependencias técnicas y funcionales entre equipos.</span>
                             </li>
 
                             <li>
-                                Follow technical gaps, risks and
-                                responsibilities.
+                                <span data-i18n="governanceLi3">Hacer seguimiento de brechas técnicas, riesgos y responsabilidades.</span>
                             </li>
 
                             <li>
-                                Coordinate incident resolution and
-                                project evolution.
+                                <span data-i18n="governanceLi4">Coordinar la resolución de incidencias y la evolución del proyecto.</span>
                             </li>
 
                             <li>
-                                Prepare technical handover and
-                                transition to service.
+                                <span data-i18n="governanceLi5">Preparar la transferencia técnica y la transición al servicio.</span>
                             </li>
 
                             <li>
-                                Support technical governance and
-                                project follow-up.
+                                <span data-i18n="governanceLi6">Apoyar la gobernanza técnica y el seguimiento del proyecto.</span>
                             </li>
 
                         </ul>
@@ -1060,21 +1038,18 @@
             <div class="container">
 
                 <div class="section-label">
-                    How I Work
+                    <span data-i18n="howLabel">Cómo trabajo</span>
                 </div>
 
 
                 <h2 class="section-title">
-                    Automate & Improve
+                    <span data-i18n="howTitle">Automatizar y mejorar</span>
                 </h2>
 
 
                 <p class="how-intro">
 
-                    I actively explore where AI can make Project
-                    Management more efficient, particularly in
-                    repetitive activities that consume time without
-                    necessarily adding proportional value.
+                    <span data-i18n="howIntro">Exploro activamente dónde la IA puede hacer más eficiente la gestión de proyectos, especialmente en actividades repetitivas que consumen tiempo sin aportar necesariamente un valor proporcional.</span>
 
                 </p>
 
@@ -1092,22 +1067,13 @@
                     <div>
 
                         <h3>
-                            AI-driven workflows
+                            <span data-i18n="automationTitle">Flujos de trabajo impulsados por IA</span>
                         </h3>
 
 
                         <p>
 
-                            I use AI to explore and design workflows
-                            that can automate repetitive management
-                            activities, accelerate information
-                            processing, improve documentation and
-                            support more efficient project execution.
-
-                            The objective is not to replace project
-                            management, but to reduce operational
-                            overhead and create more time for
-                            coordination, decisions and delivery.
+                            <span data-i18n="automationText">Utilizo IA para explorar y diseñar flujos de trabajo que automaticen actividades repetitivas de gestión, aceleren el procesamiento de información, mejoren la documentación y favorezcan una ejecución más eficiente. El objetivo no es sustituir la gestión de proyectos, sino reducir la carga operativa y crear más tiempo para la coordinación, las decisiones y la entrega.</span>
 
                         </p>
 
@@ -1130,19 +1096,18 @@
             <div class="container">
 
                 <div class="section-label">
-                    Contact
+                    <span data-i18n="contactLabel">Contacto</span>
                 </div>
 
 
                 <h2 class="section-title">
-                    Let's connect.
+                    <span data-i18n="contactTitle">Hablemos.</span>
                 </h2>
 
 
                 <p class="contact-text">
 
-                    Interested in Project Management,
-                    technology or AI-driven workflows?
+                    <span data-i18n="contactText">¿Te interesa la gestión de proyectos, la tecnología o los flujos de trabajo con IA?</span>
 
                 </p>
 
@@ -1197,6 +1162,57 @@
 
     </footer>
 
+    <script>
+        const translations = {
+            en: {
+                navAbout: 'About', navExpertise: 'Expertise', navExperience: 'Experience', navHow: 'How I Work', navContact: 'Contact',
+                eyebrow: 'Technical Project Manager', heroHeading: 'Technical Project Manager',
+                heroTitle: 'Leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.',
+                heroDescription: 'I manage project planning, delivery, risks and dependencies while coordinating business and technical teams throughout the project lifecycle.',
+                currentExperience: 'Current experience', aboutLabel: 'About', aboutTitle: 'Project Management with a technical mindset.',
+                aboutP1: 'Technical Project Manager leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.',
+                aboutP2: 'I actively explore and apply AI to automate repetitive management activities, improve workflows and help make Project Management more efficient.',
+                aboutP3: 'I manage project planning, delivery, risks and dependencies while coordinating business and technical teams throughout the project lifecycle.',
+                expertiseLabel: 'Expertise', expertiseTitle: 'What I focus on', card1Title: 'Project Management', card1Text: 'Planning, delivery, risks, dependencies and coordination throughout the project lifecycle.',
+                card2Title: 'Technical Coordination', card2Text: 'Connecting business requirements with technical teams, stakeholders and delivery.',
+                card3Title: 'Technical Governance', card3Text: 'Following dependencies, responsibilities, risks, incidents and project evolution.',
+                card4Title: 'AI Automation', card4Text: 'Exploring AI-driven workflows to automate repetitive PM activities and improve productivity.',
+                experienceLabel: 'Experience', experienceTitle: 'Technical Project Management',
+                experienceIntro: 'Managing complex digital initiatives by connecting business objectives, technical teams and delivery throughout the project lifecycle.',
+                planningTitle: 'Project Planning & Delivery', planningText: 'Coordinating project planning and delivery across multiple teams, adapting plans as technical dependencies and project constraints evolve.',
+                planningLi1: 'Coordinate delivery planning and project milestones.', planningLi2: 'Track committed dates and delivery dependencies.', planningLi3: 'Identify gaps, risks and impacts on project timelines.', planningLi4: 'Re-plan delivery when dependencies or technical constraints change.', planningLi5: 'Maintain visibility of project progress and pending actions.',
+                governanceTitle: 'Technical Coordination & Governance', governanceText: 'Acting as a connection point between business, UX, architecture, development, vendors and service teams.',
+                governanceLi1: 'Coordinate business and technical stakeholders.', governanceLi2: 'Manage cross-team technical and functional dependencies.', governanceLi3: 'Follow technical gaps, risks and responsibilities.', governanceLi4: 'Coordinate incident resolution and project evolution.', governanceLi5: 'Prepare technical handover and transition to service.', governanceLi6: 'Support technical governance and project follow-up.',
+                howLabel: 'How I Work', howTitle: 'Automate & Improve', howIntro: 'I actively explore where AI can make Project Management more efficient, particularly in repetitive activities that consume time without necessarily adding proportional value.',
+                automationTitle: 'AI-driven workflows', automationText: 'I use AI to explore and design workflows that can automate repetitive management activities, accelerate information processing, improve documentation and support more efficient project execution. The objective is not to replace project management, but to reduce operational overhead and create more time for coordination, decisions and delivery.',
+                contactLabel: 'Contact', contactTitle: "Let's connect.", contactText: 'Interested in Project Management, technology or AI-driven workflows?'
+            }
+        };
+
+        const spanishTitle = 'Ivan Picó | Project Manager Técnico';
+        const englishTitle = 'Ivan Picó | Technical Project Manager';
+        const spanishDescription = 'Ivan Picó - Project Manager Técnico que utiliza automatización con IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo impulsados por IA.';
+        const englishDescription = 'Ivan Picó - Technical Project Manager leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.';
+
+        function setLanguage(language) {
+            document.documentElement.lang = language;
+            document.title = language === 'en' ? englishTitle : spanishTitle;
+            document.querySelector('meta[name="description"]').content = language === 'en' ? englishDescription : spanishDescription;
+            document.querySelectorAll('[data-i18n]').forEach((element) => {
+                const key = element.dataset.i18n;
+                element.textContent = language === 'en' ? translations.en[key] : element.dataset.es || element.textContent;
+            });
+            document.querySelectorAll('[data-i18n]').forEach((element) => {
+                if (!element.dataset.es) element.dataset.es = element.textContent;
+            });
+            document.getElementById('language-selector').setAttribute('aria-label', language === 'en' ? 'Select language' : 'Seleccionar idioma');
+        }
+
+        const languageSelector = document.getElementById('language-selector');
+        document.querySelectorAll('[data-i18n]').forEach((element) => { element.dataset.es = element.textContent; });
+        languageSelector.addEventListener('change', (event) => setLanguage(event.target.value));
+        setLanguage('es');
+    </script>
 
 </body>
 
