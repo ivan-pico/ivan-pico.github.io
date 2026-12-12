@@ -1,1219 +1,253 @@
 <!DOCTYPE html>
 <html lang="es">
-
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Ivan Picó | Project Manager Técnico</title>
-
-    <meta name="description"
-        content="Ivan Picó - Project Manager Técnico que utiliza automatización con IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo impulsados por IA.">
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-
-    <link rel="apple-touch-icon"
-        sizes="180x180"
-        href="/favicon/apple-touch-icon.png">
-
-    <link rel="icon"
-        type="image/png"
-        sizes="32x32"
-        href="/favicon/favicon-32x32.png">
-
-    <link rel="icon"
-        type="image/png"
-        sizes="16x16"
-        href="/favicon/favicon-16x16.png">
-
-    <link rel="manifest"
-        href="/favicon/site.webmanifest">
-
+    <meta name="description" content="Ivan Picó - Project Manager Técnico que utiliza automatización con IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo impulsados por IA.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/site.webmanifest">
     <meta name="theme-color" content="#ffffff">
-
-    <style>
-
-        :root {
-            --background: #ffffff;
-            --surface: #f7f8fa;
-            --surface-dark: #111111;
-            --text: #171717;
-            --text-secondary: #666666;
-            --border: #e6e6e6;
-            --accent: #2457d6;
-            --accent-light: #eef3ff;
-            --max-width: 1120px;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            font-family: -apple-system,
-                BlinkMacSystemFont,
-                "Segoe UI",
-                Roboto,
-                Helvetica,
-                Arial,
-                sans-serif;
-            color: var(--text);
-            background: var(--background);
-            line-height: 1.6;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .container {
-            width: min(100% - 40px, var(--max-width));
-            margin: 0 auto;
-        }
-
-        /* =========================
-           NAVIGATION
-        ========================= */
-
-        .navbar {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .navbar-inner {
-            min-height: 68px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-weight: 600;
-        }
-
-        .brand img {
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .brand-name {
-            font-size: 16px;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 28px;
-        }
-
-        .nav-links a {
-            color: #555;
-            font-size: 14px;
-            transition: color 0.2s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--text);
-        }
-
-        .linkedin-link {
-            font-size: 21px !important;
-        }
-
-        .language-selector {
-            padding: 6px 8px;
-            border: 1px solid var(--border);
-            border-radius: 5px;
-            background: white;
-            color: #555;
-            font: inherit;
-            font-size: 13px;
-            cursor: pointer;
-        }
-
-        /* =========================
-           HERO
-        ========================= */
-
-        .hero {
-            padding: 110px 0 120px;
-        }
-
-        .hero-content {
-            max-width: 900px;
-        }
-
-        .hero-eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 22px;
-            padding: 7px 13px;
-            background: var(--accent-light);
-            color: var(--accent);
-            border-radius: 20px;
-            font-size: 13px;
-            font-weight: 600;
-        }
-
-        .hero h1 {
-            margin: 0 0 25px;
-            font-size: clamp(46px, 7vw, 78px);
-            line-height: 1.02;
-            letter-spacing: -0.045em;
-            font-weight: 700;
-        }
-
-        .hero-title {
-            font-size: clamp(22px, 3vw, 30px);
-            line-height: 1.3;
-            font-weight: 500;
-            color: #444;
-            max-width: 850px;
-            margin-bottom: 28px;
-        }
-
-        .hero-description {
-            max-width: 760px;
-            font-size: 18px;
-            color: var(--text-secondary);
-            margin: 0;
-        }
-
-        .hero-actions {
-            display: flex;
-            gap: 14px;
-            margin-top: 35px;
-            flex-wrap: wrap;
-        }
-
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 9px;
-            padding: 12px 20px;
-            border-radius: 7px;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .button-primary {
-            color: white;
-            background: var(--surface-dark);
-        }
-
-        .button-primary:hover {
-            transform: translateY(-1px);
-            opacity: 0.9;
-        }
-
-        .button-secondary {
-            border: 1px solid var(--border);
-            color: var(--text);
-            background: white;
-        }
-
-        .button-secondary:hover {
-            background: var(--surface);
-        }
-
-        /* =========================
-           SECTIONS
-        ========================= */
-
-        section {
-            padding: 100px 0;
-        }
-
-        .section-label {
-            color: var(--accent);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            font-size: 12px;
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-
-        .section-title {
-            margin: 0 0 45px;
-            font-size: clamp(32px, 5vw, 46px);
-            line-height: 1.1;
-            letter-spacing: -0.035em;
-        }
-
-        /* =========================
-           ABOUT
-        ========================= */
-
-        .about {
-            background: var(--surface);
-        }
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 80px;
-            align-items: start;
-        }
-
-        .about-intro {
-            font-size: 22px;
-            line-height: 1.45;
-            font-weight: 500;
-        }
-
-        .about-text {
-            color: var(--text-secondary);
-            font-size: 17px;
-        }
-
-        .about-text p {
-            margin-top: 0;
-            margin-bottom: 22px;
-        }
-
-        /* =========================
-           EXPERTISE
-        ========================= */
-
-        .expertise-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1px;
-            background: var(--border);
-            border: 1px solid var(--border);
-        }
-
-        .expertise-card {
-            background: white;
-            padding: 32px 26px;
-            min-height: 180px;
-        }
-
-        .expertise-icon {
-            font-size: 22px;
-            color: var(--accent);
-            margin-bottom: 25px;
-        }
-
-        .expertise-card h3 {
-            margin: 0 0 10px;
-            font-size: 18px;
-        }
-
-        .expertise-card p {
-            margin: 0;
-            color: var(--text-secondary);
-            font-size: 14px;
-        }
-
-        /* =========================
-           CURRENT EXPERIENCE
-        ========================= */
-
-        .experience {
-            background: var(--surface);
-        }
-
-        .experience-intro {
-            max-width: 760px;
-            color: var(--text-secondary);
-            font-size: 17px;
-            margin-bottom: 50px;
-        }
-
-        .experience-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
-
-        .experience-card {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 35px;
-            transition:
-                transform 0.2s ease,
-                box-shadow 0.2s ease;
-        }
-
-        .experience-card:hover {
-            transform: translateY(-3px);
-            box-shadow:
-                0 12px 35px rgba(0, 0, 0, 0.07);
-        }
-
-        .experience-icon {
-            width: 46px;
-            height: 46px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 25px;
-            border-radius: 8px;
-            background: var(--accent-light);
-            color: var(--accent);
-            font-size: 19px;
-        }
-
-        .experience-card h3 {
-            margin: 0 0 15px;
-            font-size: 22px;
-            line-height: 1.3;
-        }
-
-        .experience-card > p {
-            color: var(--text-secondary);
-            margin-bottom: 25px;
-        }
-
-        .experience-card ul {
-            padding-left: 20px;
-            margin: 0;
-            color: #555;
-            font-size: 14px;
-        }
-
-        .experience-card li {
-            margin-bottom: 10px;
-        }
-
-        /* =========================
-           HOW I WORK
-        ========================= */
-
-        .how-i-work {
-            background: white;
-        }
-
-        .how-intro {
-            max-width: 760px;
-            color: var(--text-secondary);
-            font-size: 18px;
-            margin-bottom: 45px;
-        }
-
-        .automation-card {
-            display: grid;
-            grid-template-columns: auto 1fr;
-            gap: 25px;
-            padding: 40px;
-            background: var(--surface-dark);
-            color: white;
-            border-radius: 10px;
-        }
-
-        .automation-icon {
-            width: 54px;
-            height: 54px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-            background: #242424;
-            color: #9db7ff;
-            font-size: 22px;
-        }
-
-        .automation-card h3 {
-            margin: 0 0 12px;
-            font-size: 25px;
-        }
-
-        .automation-card p {
-            margin: 0;
-            max-width: 750px;
-            color: #bdbdbd;
-            font-size: 16px;
-        }
-
-        /* =========================
-           CONTACT
-        ========================= */
-
-        .contact {
-            background: var(--surface-dark);
-            color: white;
-            text-align: center;
-        }
-
-        .contact .section-label {
-            color: #9db7ff;
-        }
-
-        .contact h2 {
-            margin-bottom: 20px;
-        }
-
-        .contact-text {
-            max-width: 620px;
-            margin: 0 auto 35px;
-            color: #aaa;
-            font-size: 17px;
-        }
-
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 18px;
-            flex-wrap: wrap;
-        }
-
-        .contact-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 12px 18px;
-            border: 1px solid #333;
-            border-radius: 7px;
-            color: white;
-            transition: background 0.2s ease;
-        }
-
-        .contact-link:hover {
-            background: #222;
-        }
-
-        /* =========================
-           FOOTER
-        ========================= */
-
-        footer {
-            padding: 25px 0;
-            background: var(--surface-dark);
-            color: #666;
-            border-top: 1px solid #222;
-            text-align: center;
-            font-size: 12px;
-        }
-
-        /* =========================
-           RESPONSIVE
-        ========================= */
-
-        @media (max-width: 900px) {
-
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 35px;
-            }
-
-            .expertise-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .experience-grid {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-        @media (max-width: 700px) {
-
-            .container {
-                width: min(100% - 28px, var(--max-width));
-            }
-
-            .navbar-inner {
-                min-height: 60px;
-            }
-
-            .brand-name {
-                display: none;
-            }
-
-            .nav-links {
-                gap: 15px;
-            }
-
-            .nav-links a {
-                font-size: 12px;
-            }
-
-            .hero {
-                padding: 75px 0 85px;
-            }
-
-            section {
-                padding: 75px 0;
-            }
-
-            .hero-title {
-                font-size: 21px;
-            }
-
-            .hero-description {
-                font-size: 16px;
-            }
-
-            .expertise-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .automation-card {
-                grid-template-columns: 1fr;
-                padding: 30px;
-            }
-
-        }
-
-    </style>
-
-</head>
-
-<body>
-
-    <!-- =========================
-         NAVIGATION
-    ========================= -->
-
-    <nav class="navbar">
-
-        <div class="container navbar-inner">
-
-            <a href="#top" class="brand">
-
-                <img
-                    src="images/ivanpico_rounded.png"
-                    alt="Ivan Picó">
-
-                <span class="brand-name">
-                    Ivan Picó
-                </span>
-
-            </a>
-
-            <div class="nav-links">
-
-                <a href="#about">
-                    <span data-i18n="navAbout">Sobre mí</span>
-                </a>
-
-                <a href="#expertise">
-                    <span data-i18n="navExpertise">Especialidades</span>
-                </a>
-
-                <a href="#experience">
-                    <span data-i18n="navExperience">Experiencia</span>
-                </a>
-
-                <a href="#how-i-work">
-                    <span data-i18n="navHow">Cómo trabajo</span>
-                </a>
-
-                <a href="#contact">
-                    <span data-i18n="navContact">Contacto</span>
-                </a>
-
-                <select id="language-selector" class="language-selector" aria-label="Seleccionar idioma">
-                    <option value="es">ES</option>
-                    <option value="en">EN</option>
-                </select>
-
-                <a
-                    href="https://www.linkedin.com/in/ivanpico"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="linkedin-link"
-                    aria-label="LinkedIn">
-
-                    <i class="fab fa-linkedin"></i>
-
-                </a>
-
-            </div>
-
+    <script>document.documentElement.className='js';</script>
+    <link rel="stylesheet" href="home.css">
+  </head>
+  <body><a class="skip" href="#main"><span data-en="Skip to content">Saltar al contenido</span></a>
+    <header class="navbar">
+      <div class="container navbar-inner"><a href="#top" class="brand"><img src="images/ivanpico_rounded.png" alt="" width="42" height="42"><span>Ivan Picó</span></a><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menú" data-en-label="Menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+        <nav id="menu" class="nav-links" aria-label="Principal" data-en-label="Main"><a href="#about"><span data-en="About">Sobre mí</span></a><a href="#solve"><span data-en="What I solve">Qué resuelvo</span></a><a href="#projects"><span data-en="Projects">Proyectos</span></a><a href="#experience"><span data-en="Experience">Experiencia</span></a><a href="#how-i-work"><span data-en="How I work">Cómo trabajo</span></a><a href="#contact"><span data-en="Contact">Contacto</span></a></nav>
+        <div class="nav-tools"><select class="language-selector" aria-label="Seleccionar idioma" data-en-label="Select language"><option value="es">ES</option><option value="en">EN</option></select><a class="linkedin-link" href="https://www.linkedin.com/in/ivanpico" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div>
+      </div>
+    </header>
+    <main id="main">
+      <div id="top"></div>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1><span data-en="Technical Project Manager">Project Manager Técnico</span></h1>
+            <p class="lead"><span data-en="Leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.">Utilizo automatización impulsada por IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo con IA.</span></p>
+            <p class="desc"><span data-en="I manage project planning, delivery, risks and dependencies while coordinating business and technical teams throughout the project lifecycle.">Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida del proyecto.</span></p>
+            <div class="actions"><a class="button button-primary" href="#projects"><span data-en="View projects">Ver proyectos</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></a><a class="button button-secondary" href="https://www.linkedin.com/in/ivanpico" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a></div>
+          </div>
+          <div class="collage">
+            <figure><img src="images/ia-metrics-480.webp" srcset="images/ia-metrics-480.webp 480w, images/ia-metrics.webp 1200w" sizes="(min-width:981px) 520px, 94vw" width="1200" height="750" alt="Captura del resumen del panel de ia-metrics" data-en-alt="Screenshot of the ia-metrics summary dashboard"></figure>
+            <figure><img src="images/viajarconcamper-480.webp" srcset="images/viajarconcamper-480.webp 480w, images/viajarconcamper.webp 1200w" sizes="(min-width:981px) 520px, 94vw" width="1200" height="750" alt="Captura de la portada de Viajar con Camper" data-en-alt="Screenshot of the Viajar con Camper home page"></figure>
+          </div>
         </div>
-
-    </nav>
-
-
-    <main id="top">
-
-        <!-- =========================
-             HERO
-        ========================= -->
-
-        <section class="hero">
-
-            <div class="container">
-
-                <div class="hero-content">
-
-                    <div class="hero-eyebrow">
-
-                        <i class="fas fa-project-diagram"></i>
-
-                        <span data-i18n="eyebrow">Project Manager Técnico</span>
-
-                    </div>
-
-
-                    <h1>
-                        <span data-i18n="heroHeading">Project Manager Técnico</span>
-                    </h1>
-
-
-                    <div class="hero-title">
-
-                        <span data-i18n="heroTitle">Utilizo automatización impulsada por IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo con IA.</span>
-
-                    </div>
-
-
-                    <p class="hero-description">
-
-                        <span data-i18n="heroDescription">Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida del proyecto.</span>
-
-                    </p>
-
-
-                    <div class="hero-actions">
-
-                        <a
-                            href="#experience"
-                            class="button button-primary">
-
-                            <span data-i18n="currentExperience">Experiencia actual</span>
-
-                            <i class="fas fa-arrow-down"></i>
-
-                        </a>
-
-
-                        <a
-                            href="https://www.linkedin.com/in/ivanpico"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="button button-secondary">
-
-                            <i class="fab fa-linkedin"></i>
-
-                            LinkedIn
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-             ABOUT
-        ========================= -->
-
-        <section id="about" class="about">
-
-            <div class="container">
-
-                <div class="section-label">
-                    <span data-i18n="aboutLabel">Sobre mí</span>
-                </div>
-
-
-                <div class="about-grid">
-
-                    <div>
-
-                        <h2 class="section-title">
-
-                            <span data-i18n="aboutTitle">Gestión de proyectos con mentalidad técnica.</span>
-
-                        </h2>
-
-                    </div>
-
-
-                    <div class="about-text">
-
-                        <p>
-
-                            <span data-i18n="aboutP1">Project Manager Técnico que utiliza automatización impulsada por IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo con IA.</span>
-
-                        </p>
-
-
-                        <p>
-
-                            <span data-i18n="aboutP2">Exploro y aplico activamente la IA para automatizar actividades de gestión repetitivas, mejorar flujos de trabajo y hacer la gestión de proyectos más eficiente.</span>
-
-                        </p>
-
-
-                        <p>
-
-                            <span data-i18n="aboutP3">Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida del proyecto.</span>
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-             EXPERTISE
-        ========================= -->
-
-        <section id="expertise">
-
-            <div class="container">
-
-                <div class="section-label">
-                    <span data-i18n="expertiseLabel">Especialidades</span>
-                </div>
-
-
-                <h2 class="section-title">
-                    <span data-i18n="expertiseTitle">En qué me centro</span>
-                </h2>
-
-
-                <div class="expertise-grid">
-
-
-                    <article class="expertise-card">
-
-                        <div class="expertise-icon">
-
-                            <i class="fas fa-project-diagram"></i>
-
-                        </div>
-
-                        <h3>
-                            <span data-i18n="card1Title">Gestión de proyectos</span>
-                        </h3>
-
-                        <p>
-
-                            <span data-i18n="card1Text">Planificación, entrega, riesgos, dependencias y coordinación durante todo el ciclo de vida del proyecto.</span>
-
-                        </p>
-
-                    </article>
-
-
-                    <article class="expertise-card">
-
-                        <div class="expertise-icon">
-
-                            <i class="fas fa-cogs"></i>
-
-                        </div>
-
-                        <h3>
-                            <span data-i18n="card2Title">Coordinación técnica</span>
-                        </h3>
-
-                        <p>
-
-                            <span data-i18n="card2Text">Conexión de requisitos de negocio con equipos técnicos, partes interesadas y la entrega.</span>
-
-                        </p>
-
-                    </article>
-
-
-                    <article class="expertise-card">
-
-                        <div class="expertise-icon">
-
-                            <i class="fas fa-sitemap"></i>
-
-                        </div>
-
-                        <h3>
-                            <span data-i18n="card3Title">Gobernanza técnica</span>
-                        </h3>
-
-                        <p>
-
-                            <span data-i18n="card3Text">Seguimiento de dependencias, responsabilidades, riesgos, incidencias y evolución del proyecto.</span>
-
-                        </p>
-
-                    </article>
-
-
-                    <article class="expertise-card">
-
-                        <div class="expertise-icon">
-
-                            <i class="fas fa-robot"></i>
-
-                        </div>
-
-                        <h3>
-                            <span data-i18n="card4Title">Automatización con IA</span>
-                        </h3>
-
-                        <p>
-
-                            <span data-i18n="card4Text">Exploración de flujos de trabajo impulsados por IA para automatizar actividades repetitivas y mejorar la productividad.</span>
-
-                        </p>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-             CURRENT EXPERIENCE
-        ========================= -->
-
-        <section id="experience" class="experience">
-
-            <div class="container">
-
-                <div class="section-label">
-                    <span data-i18n="experienceLabel">Experiencia</span>
-                </div>
-
-
-                <h2 class="section-title">
-                    <span data-i18n="experienceTitle">Gestión técnica de proyectos</span>
-                </h2>
-
-
-                <p class="experience-intro">
-
-                    <span data-i18n="experienceIntro">Gestión de iniciativas digitales complejas, conectando objetivos de negocio, equipos técnicos y entrega durante todo el ciclo de vida del proyecto.</span>
-
-                </p>
-
-
-                <div class="experience-grid">
-
-
-                    <!-- PROJECT PLANNING -->
-
-                    <article class="experience-card">
-
-                        <div class="experience-icon">
-
-                            <i class="fas fa-calendar-check"></i>
-
-                        </div>
-
-
-                        <h3>
-                            <span data-i18n="planningTitle">Planificación y entrega de proyectos</span>
-                        </h3>
-
-
-                        <p>
-
-                            <span data-i18n="planningText">Coordinación de la planificación y entrega de proyectos entre varios equipos, adaptando los planes a medida que evolucionan las dependencias técnicas y las restricciones del proyecto.</span>
-
-                        </p>
-
-
-                        <ul>
-
-                            <li>
-                                <span data-i18n="planningLi1">Coordinar la planificación de entregas y los hitos del proyecto.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="planningLi2">Hacer seguimiento de fechas comprometidas y dependencias de entrega.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="planningLi3">Identificar brechas, riesgos e impactos en los plazos del proyecto.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="planningLi4">Replanificar las entregas cuando cambien las dependencias o restricciones técnicas.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="planningLi5">Mantener visibilidad sobre el progreso del proyecto y las acciones pendientes.</span>
-                            </li>
-
-                        </ul>
-
-                    </article>
-
-
-                    <!-- TECHNICAL COORDINATION -->
-
-                    <article class="experience-card">
-
-                        <div class="experience-icon">
-
-                            <i class="fas fa-network-wired"></i>
-
-                        </div>
-
-
-                        <h3>
-                            <span data-i18n="governanceTitle">Coordinación técnica y gobernanza</span>
-                        </h3>
-
-
-                        <p>
-
-                            <span data-i18n="governanceText">Como punto de conexión entre negocio, UX, arquitectura, desarrollo, proveedores y equipos de servicio.</span>
-
-                        </p>
-
-
-                        <ul>
-
-                            <li>
-                                <span data-i18n="governanceLi1">Coordinar a las partes interesadas de negocio y técnicas.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="governanceLi2">Gestionar dependencias técnicas y funcionales entre equipos.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="governanceLi3">Hacer seguimiento de brechas técnicas, riesgos y responsabilidades.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="governanceLi4">Coordinar la resolución de incidencias y la evolución del proyecto.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="governanceLi5">Preparar la transferencia técnica y la transición al servicio.</span>
-                            </li>
-
-                            <li>
-                                <span data-i18n="governanceLi6">Apoyar la gobernanza técnica y el seguimiento del proyecto.</span>
-                            </li>
-
-                        </ul>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-             HOW I WORK
-        ========================= -->
-
-        <section id="how-i-work" class="how-i-work">
-
-            <div class="container">
-
-                <div class="section-label">
-                    <span data-i18n="howLabel">Cómo trabajo</span>
-                </div>
-
-
-                <h2 class="section-title">
-                    <span data-i18n="howTitle">Automatizar y mejorar</span>
-                </h2>
-
-
-                <p class="how-intro">
-
-                    <span data-i18n="howIntro">Exploro activamente dónde la IA puede hacer más eficiente la gestión de proyectos, especialmente en actividades repetitivas que consumen tiempo sin aportar necesariamente un valor proporcional.</span>
-
-                </p>
-
-
-                <div class="automation-card">
-
-
-                    <div class="automation-icon">
-
-                        <i class="fas fa-robot"></i>
-
-                    </div>
-
-
-                    <div>
-
-                        <h3>
-                            <span data-i18n="automationTitle">Flujos de trabajo impulsados por IA</span>
-                        </h3>
-
-
-                        <p>
-
-                            <span data-i18n="automationText">Utilizo IA para explorar y diseñar flujos de trabajo que automaticen actividades repetitivas de gestión, aceleren el procesamiento de información, mejoren la documentación y favorezcan una ejecución más eficiente. El objetivo no es sustituir la gestión de proyectos, sino reducir la carga operativa y crear más tiempo para la coordinación, las decisiones y la entrega.</span>
-
-                        </p>
-
-                    </div>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =========================
-             CONTACT
-        ========================= -->
-
-        <section id="contact" class="contact">
-
-            <div class="container">
-
-                <div class="section-label">
-                    <span data-i18n="contactLabel">Contacto</span>
-                </div>
-
-
-                <h2 class="section-title">
-                    <span data-i18n="contactTitle">Hablemos.</span>
-                </h2>
-
-
-                <p class="contact-text">
-
-                    <span data-i18n="contactText">¿Te interesa la gestión de proyectos, la tecnología o los flujos de trabajo con IA?</span>
-
-                </p>
-
-
-                <div class="contact-links">
-
-
-                    <a
-                        href="https://www.linkedin.com/in/ivanpico"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="contact-link">
-
-                        <i class="fab fa-linkedin"></i>
-
-                        LinkedIn
-
-                    </a>
-
-
-                    <a
-                        href="mailto:ivan.pico.martin@gmail.com"
-                        class="contact-link">
-
-                        <i class="fas fa-envelope"></i>
-
-                        Email
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- =========================
-         FOOTER
-    ========================= -->
-
-    <footer>
-
+      </section>
+      <section id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="section-label"><span data-en="About">Sobre mí</span></p>
+            <h2 class="section-title"><span data-en="Project Management with a technical mindset.">Gestión de proyectos con mentalidad técnica.</span></h2>
+            <p><span data-en="I am Ivan Picó, a Technical Project Manager. I manage project planning, delivery, risks and dependencies, coordinating business and technical teams throughout the lifecycle.">Soy Ivan Picó, Project Manager Técnico. Gestiono la planificación, entrega, riesgos y dependencias de proyectos, coordinando equipos de negocio y técnicos durante todo el ciclo de vida.</span></p>
+            <p><span data-en="What I enjoy most is helping a project that starts out ill-defined end up succeeding.">Me gusta especialmente ayudar a que un proyecto que empieza poco definido acabe saliendo bien.</span></p>
+            <p><span data-en="I actively explore and apply AI to automate repetitive management work and improve workflows. And when I am not managing projects, I code small ones for fun.">Exploro y aplico activamente la IA para automatizar actividades de gestión repetitivas y mejorar flujos de trabajo. Y cuando no gestiono proyectos, programo otros pequeños por diversión.</span></p>
+            <div class="actions"><a class="button button-secondary" href="https://www.linkedin.com/in/ivanpico" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn<span class="sr-only"> <span data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span></span></a></div>
+          </div><img src="images/ivanpico.jpg" alt="Retrato de Ivan Picó" data-en-alt="Portrait of Ivan Picó" loading="lazy">
+        </div>
+      </section>
+      <section id="solve" class="alt">
         <div class="container">
-
-            © Ivan Picó
-
+          <p class="section-label"><span data-en="What I solve">Qué resuelvo</span></p>
+          <h2 class="section-title"><span data-en="Projects that move forward">Proyectos que salen adelante</span></h2>
+          <p class="intro"><span data-en="The common problems companies face and how I turn them into projects that move forward, through technical project management.">Los problemas habituales en las empresas y cómo los convierto en proyectos que avanzan, desde la gestión técnica.</span></p>
+          <div class="pains">
+            <article class="pain">
+              <div class="exp-icon"><i class="fas fa-exchange-alt" aria-hidden="true"></i></div>
+              <h3><span data-en="Business and tech, aligned">Negocio y técnica, alineados</span></h3>
+              <p class="what"><strong><span data-en="The problem:">El problema:</span></strong> <span data-en="Requirements reach the technical team half-formed, or technical limits never reach the business.">Los requisitos llegan al equipo técnico a medias, o las limitaciones técnicas no llegan a negocio.</span></p>
+              <p class="how"><strong><span data-en="How I approach it:">Cómo lo abordo:</span></strong> <span data-en="I act as the connection point between business, UX, architecture, development and vendors.">Hago de punto de conexión entre negocio, UX, arquitectura, desarrollo y proveedores.</span></p>
+            </article>
+            <article class="pain">
+              <div class="exp-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+              <h3><span data-en="More time to coordinate and decide">Más tiempo para coordinar y decidir</span></h3>
+              <p class="what"><strong><span data-en="The problem:">El problema:</span></strong> <span data-en="Manual reports, follow-up and documentation take time away from coordinating and deciding.">Informes, seguimiento y documentación manuales restan tiempo a coordinar y decidir.</span></p>
+              <p class="how"><strong><span data-en="How I approach it:">Cómo lo abordo:</span></strong> <span data-en="I solve it with AI-assisted management: I automate those tasks with AI-driven workflows.">Lo resuelvo con gestión apoyada en IA: automatizo esas tareas con flujos de trabajo con IA.</span></p>
+            </article>
+            <article class="pain">
+              <div class="exp-icon"><i class="fas fa-compass" aria-hidden="true"></i></div>
+              <h3><span data-en="Well-defined projects, supported through to delivery">Proyectos bien definidos y acompañados hasta la entrega</span></h3>
+              <p class="what"><strong><span data-en="The problem:">El problema:</span></strong> <span data-en="Your project starts out ill-defined and your IT service provider does not reply, replies late or does not stand by you throughout the project.">Tu proyecto arranca sin definir y tu proveedor de servicios IT no responde, responde tarde o no te acompaña durante el proyecto.</span></p>
+              <p class="how"><strong><span data-en="How I approach it:">Cómo lo abordo:</span></strong> <span data-en="I clarify the scope, answer your questions without delay and manage the project through to delivery.">Aclaro el alcance, atiendo tus dudas sin esperas y gestiono el proyecto hasta la entrega.</span></p>
+            </article>
+          </div>
         </div>
-
+      </section>
+      <section id="projects">
+        <div class="container">
+          <!-- ================= CABECERA DE LA SECCIÓN ================= -->
+          <!-- Etiqueta pequeña sobre el título -->
+          <p class="section-label"><span data-en="Projects">Proyectos</span></p>
+          <!-- Título de la sección -->
+          <h2 class="section-title"><span data-en="From problem to solution">Del problema a la solución</span></h2>
+          <!-- Subtítulo -->
+          <p class="intro"><span data-en="Applications, websites and tools where I add value to the product, from definition through to delivery.">Aplicaciones, webs y herramientas en las que aporto valor al producto, desde la definición hasta la entrega.</span></p>
+          <!-- ================= PROYECTOS VISIBLES (3) ================= -->
+          <ul class="grid">
+            <!-- ========== PROYECTO 1: ia-metrics ========== -->
+            <li>
+              <article class="card" id="p-ia">
+                <!-- CAPTURA: ficheros images/NOMBRE.webp y NOMBRE-480.webp; texto alternativo ES y EN -->
+                <div class="card-shot"><button type="button" class="shot-btn" data-full="images/ia-metrics.webp" aria-label="Ampliar: Captura del resumen del panel de ia-metrics" data-en-label="Enlarge: Screenshot of the ia-metrics summary dashboard"><img src="images/ia-metrics-480.webp" srcset="images/ia-metrics-480.webp 480w, images/ia-metrics.webp 1200w" sizes="(min-width:1100px) 360px, (min-width:760px) 32vw, 94vw" width="1200" height="750" loading="lazy" decoding="async" alt="Captura del resumen del panel de ia-metrics" data-en-alt="Screenshot of the ia-metrics summary dashboard"></button></div>
+                <!-- ETIQUETA (ES dentro del span; EN en data-en) -->
+                <div class="card-top"><span class="tag"><span data-en="App">Aplicación</span></span></div>
+                <!-- NOMBRE -->
+                <h3><span data-en="Metrics in AI strategy">Métricas en estrategia IA</span></h3>
+                <!-- DESCRIPCIÓN (ES dentro del span; EN en data-en) -->
+                <p><span data-en="First step to apply the">Primer paso para aplicar la</span> <b><span data-en="AI strategy in your company">estrategia IA en tu empresa</span></b>:<br> <span data-en="An analytics dashboard to see how AI tools are currently used in your company: requests, cost, tokens, cache, latency and spend forecast.">Un panel de analítica para conocer el uso actual de herramientas de IA en tu empresa: consultas, coste, tokens, caché, latencia y previsión de gasto.</span>
+          <br><b><span data-en="Open the app to see a dashboard running in a production environment, with real-time data.">Abre la aplicación para abrir un panel en un entorno en producción, con datos en tiempo real.</span></b></p>
+                <!-- BOTÓN: enlace del proyecto y su texto (ES dentro del span; EN en data-en) -->
+                <div class="p-actions"><a class="p-open" href="https://ia-metrics.gohan.cat/" target="_blank" rel="noopener noreferrer">
+                <span data-en="Open the app">Abrir la app</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only">: ia-metrics <span data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span></span>
+              </a></div>
+              </article>
+            </li>
+            <!-- ========== PROYECTO 2: Estado del servidor ========== -->
+            <li>
+              <article class="card" id="p-st">
+                <!-- CAPTURA: ficheros images/NOMBRE.webp y NOMBRE-480.webp; texto alternativo ES y EN -->
+                <div class="card-shot"><button type="button" class="shot-btn" data-full="images/estat-servidor.webp" aria-label="Ampliar: Captura del panel Estado del servidor con datos de demostración" data-en-label="Enlarge: Screenshot of the Server status dashboard with demo data"><img src="images/estat-servidor-480.webp" srcset="images/estat-servidor-480.webp 480w, images/estat-servidor.webp 1200w" sizes="(min-width:1100px) 360px, (min-width:760px) 32vw, 94vw" width="1200" height="750" loading="lazy" decoding="async" alt="Captura del panel Estado del servidor con datos de demostración" data-en-alt="Screenshot of the Server status dashboard with demo data"></button></div>
+                <!-- ETIQUETA (ES dentro del span; EN en data-en) -->
+                <div class="card-top"><span class="tag"><span data-en="Internal tool">Herramienta interna</span></span></div>
+                <!-- NOMBRE -->
+                <h3><span data-en="Server status">Estado del servidor</span></h3>
+                <!-- DESCRIPCIÓN (ES dentro del span; EN en data-en) -->
+                <p><span data-en="Internal monitoring tool for applications and websites: overall status at a glance, 7-day history and mobile alerts.">Herramienta interna de monitorización de aplicaciones y webs: estado global de un vistazo, histórico de 7 días y avisos al móvil.</span></p>
+                <p class="note"><strong><span data-en="Built with AI-assisted programming in under 1 hour.">Desarrollado con programación con IA en menos de 1 hora.</span></strong></p>
+                <!-- Sin botón: herramienta interna, sin enlace público -->
+              </article>
+            </li>
+            <!-- ========== PROYECTO 3: Cost-Ledger ========== -->
+            <li>
+              <article class="card" id="p-cl">
+                <!-- CAPTURA: ficheros images/NOMBRE.webp y NOMBRE-480.webp; texto alternativo ES y EN -->
+                <div class="card-shot"><button type="button" class="shot-btn" data-full="images/cost-ledger.webp" aria-label="Ampliar: Captura de la pantalla de inicio de Cost-Ledger" data-en-label="Enlarge: Screenshot of the Cost-Ledger home screen"><img src="images/cost-ledger-480.webp" srcset="images/cost-ledger-480.webp 480w, images/cost-ledger.webp 1200w" sizes="(min-width:1100px) 360px, (min-width:760px) 32vw, 94vw" width="1200" height="750" loading="lazy" decoding="async" alt="Captura de la pantalla de inicio de Cost-Ledger" data-en-alt="Screenshot of the Cost-Ledger home screen"></button></div>
+                <!-- ETIQUETA (ES dentro del span; EN en data-en) -->
+                <div class="card-top"><span class="tag"><span data-en="App">Aplicación</span></span></div>
+                <!-- NOMBRE -->
+                <h3>Cost-Ledger</h3>
+                <!-- DESCRIPCIÓN (ES dentro del span; EN en data-en) -->
+                <p><span data-en="Household finance app to record income and expenses, summarise them by category and automate recurring payments. Data is encrypted on the device itself, with no accounts and no cloud.">Aplicación de economía doméstica para registrar ingresos y gastos, resumirlos por categorías y automatizar pagos periódicos. Los datos se cifran en el propio dispositivo, sin cuentas ni nube.</span></p>
+                <!-- BOTÓN: enlace del proyecto y su texto (ES dentro del span; EN en data-en) -->
+                <div class="p-actions"><a class="p-open" href="https://cost-ledger.gohan.cat/" target="_blank" rel="noopener noreferrer">
+                <span data-en="Open the app">Abrir la app</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only">: Cost-Ledger <span data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span></span>
+              </a></div>
+              </article>
+            </li>
+          </ul>
+          <!-- ================= DESPLEGABLE: 2 PROYECTOS MÁS ================= -->
+          <details class="more">
+            <!-- Texto del botón del desplegable -->
+            <summary class="button button-secondary"><span data-en="Show 2 more projects">Ver 2 proyectos más</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+            <ul class="grid">
+              <!-- ========== PROYECTO 4: Viajar con Camper ========== -->
+              <li>
+                <article class="card" id="p-vc">
+                  <!-- CAPTURA: ficheros images/NOMBRE.webp y NOMBRE-480.webp; texto alternativo ES y EN -->
+                  <div class="card-shot"><button type="button" class="shot-btn" data-full="images/viajarconcamper.webp" aria-label="Ampliar: Captura de la portada de Viajar con Camper" data-en-label="Enlarge: Screenshot of the Viajar con Camper home page"><img src="images/viajarconcamper-480.webp" srcset="images/viajarconcamper-480.webp 480w, images/viajarconcamper.webp 1200w" sizes="(min-width:1100px) 360px, (min-width:760px) 32vw, 94vw" width="1200" height="750" loading="lazy" decoding="async" alt="Captura de la portada de Viajar con Camper" data-en-alt="Screenshot of the Viajar con Camper home page"></button></div>
+                  <!-- ETIQUETA (ES dentro del span; EN en data-en) -->
+                  <div class="card-top"><span class="tag"><span data-en="Website">Web</span></span></div>
+                  <!-- NOMBRE -->
+                  <h3>Viajar con Camper</h3>
+                  <!-- DESCRIPCIÓN (ES dentro del span; EN en data-en) -->
+                  <p><span data-en="Camper van rental website with seasonal rates, suggested destinations and online booking that prices the trip from the chosen dates.">Sitio web de alquiler de furgoneta camper con tarifas por temporada, destinos sugeridos y reserva en línea con cálculo de precio según las fechas.</span></p>
+                  <!-- BOTÓN: enlace del proyecto y su texto (ES dentro del span; EN en data-en) -->
+                  <div class="p-actions"><a class="p-open" href="https://viajarconcamper.com/" target="_blank" rel="noopener noreferrer">
+                <span data-en="Visit website">Visitar la web</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only">: Viajar con Camper <span data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span></span>
+              </a></div>
+                </article>
+              </li>
+              <!-- ========== PROYECTO 5: Moments Viajes ========== -->
+              <li>
+                <article class="card" id="p-mv">
+                  <!-- CAPTURA: ficheros images/NOMBRE.webp y NOMBRE-480.webp; texto alternativo ES y EN -->
+                  <div class="card-shot"><button type="button" class="shot-btn" data-full="images/momentsviajes.webp" aria-label="Ampliar: Captura de la portada de Moments Viajes" data-en-label="Enlarge: Screenshot of the Moments Viajes home page"><img src="images/momentsviajes-480.webp" srcset="images/momentsviajes-480.webp 480w, images/momentsviajes.webp 1200w" sizes="(min-width:1100px) 360px, (min-width:760px) 32vw, 94vw" width="1200" height="750" loading="lazy" decoding="async" alt="Captura de la portada de Moments Viajes" data-en-alt="Screenshot of the Moments Viajes home page"></button></div>
+                  <!-- ETIQUETA (ES dentro del span; EN en data-en) -->
+                  <div class="card-top"><span class="tag"><span data-en="Website">Web</span></span></div>
+                  <!-- NOMBRE -->
+                  <h3>Moments Viajes</h3>
+                  <!-- DESCRIPCIÓN (ES dentro del span; EN en data-en) -->
+                  <p><span data-en="Website for a travel planner who designs tailor-made trips: how the service works, FAQ and a destination blog.">Sitio web de una travel planner de viajes a medida: cómo funciona el servicio, preguntas frecuentes y un blog de destinos.</span></p>
+                  <!-- BOTÓN: enlace del proyecto y su texto (ES dentro del span; EN en data-en) -->
+                  <div class="p-actions"><a class="p-open" href="https://momentsviajes.gohan.cat/" target="_blank" rel="noopener noreferrer">
+                <span data-en="Visit website">Visitar la web</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only">: Moments Viajes <span data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span></span>
+              </a></div>
+                </article>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="container">
+          <p class="section-label"><span data-en="Experience">Experiencia</span></p>
+          <h2 class="section-title"><span data-en="Technical Project Management">Gestión técnica de proyectos</span></h2>
+          <p class="intro"><span data-en="Managing complex digital initiatives by connecting business objectives, technical teams and delivery throughout the project lifecycle.">Gestión de iniciativas digitales complejas, conectando objetivos de negocio, equipos técnicos y entrega durante todo el ciclo de vida del proyecto.</span></p>
+          <div class="jobs">
+            <details>
+              <summary><span class="job-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></span>
+                <h3><span data-en="Project Planning &amp; Delivery">Planificación y entrega de proyectos</span></h3><i class="fas fa-chevron-down chev" aria-hidden="true"></i>
+              </summary>
+              <p><span data-en="Coordinating project planning and delivery across multiple teams, adapting plans as technical dependencies and project constraints evolve.">Coordinación de la planificación y entrega de proyectos entre varios equipos, adaptando los planes a medida que evolucionan las dependencias técnicas y las restricciones del proyecto.</span></p>
+              <ul>
+                <li><span data-en="Coordinate delivery planning and project milestones.">Coordinar la planificación de entregas y los hitos del proyecto.</span></li>
+                <li><span data-en="Track committed dates and delivery dependencies.">Hacer seguimiento de fechas comprometidas y dependencias de entrega.</span></li>
+                <li><span data-en="Identify gaps, risks and impacts on project timelines.">Identificar brechas, riesgos e impactos en los plazos del proyecto.</span></li>
+                <li><span data-en="Re-plan delivery when dependencies or technical constraints change.">Replanificar las entregas cuando cambien las dependencias o restricciones técnicas.</span></li>
+                <li><span data-en="Maintain visibility of project progress and pending actions.">Mantener visibilidad sobre el progreso del proyecto y las acciones pendientes.</span></li>
+              </ul>
+            </details>
+            <details>
+              <summary><span class="job-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+                <h3><span data-en="Technical Coordination &amp; Governance">Coordinación técnica y gobernanza</span></h3><i class="fas fa-chevron-down chev" aria-hidden="true"></i>
+              </summary>
+              <p><span data-en="Acting as a connection point between business, UX, architecture, development, vendors and service teams.">Como punto de conexión entre negocio, UX, arquitectura, desarrollo, proveedores y equipos de servicio.</span></p>
+              <ul>
+                <li><span data-en="Coordinate business and technical stakeholders.">Coordinar a las partes interesadas de negocio y técnicas.</span></li>
+                <li><span data-en="Manage cross-team technical and functional dependencies.">Gestionar dependencias técnicas y funcionales entre equipos.</span></li>
+                <li><span data-en="Follow technical gaps, risks and responsibilities.">Hacer seguimiento de brechas técnicas, riesgos y responsabilidades.</span></li>
+                <li><span data-en="Coordinate incident resolution and project evolution.">Coordinar la resolución de incidencias y la evolución del proyecto.</span></li>
+                <li><span data-en="Prepare technical handover and transition to service.">Preparar la transferencia técnica y la transición al servicio.</span></li>
+                <li><span data-en="Support technical governance and project follow-up.">Apoyar la gobernanza técnica y el seguimiento del proyecto.</span></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="how-i-work" class="alt">
+        <div class="container">
+          <p class="section-label"><span data-en="How I work">Cómo trabajo</span></p>
+          <h2 class="section-title"><span data-en="Automate &amp; Improve">Automatizar y mejorar</span></h2>
+          <p class="intro"><span data-en="I actively explore where AI can make project management more efficient, particularly in repetitive activities that consume time without necessarily adding proportional value.">Exploro activamente dónde la IA puede hacer más eficiente la gestión de proyectos, especialmente en actividades repetitivas que consumen tiempo sin aportar necesariamente un valor proporcional.</span></p>
+          <div class="auto-card">
+            <div class="auto-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+            <div>
+              <h3><span data-en="AI-driven workflows">Flujos de trabajo impulsados por IA</span></h3>
+              <p><span data-en="I use AI to explore and design workflows that can automate repetitive management activities, accelerate information processing, improve documentation and support more efficient project execution. The objective is not to replace project management, but to reduce operational overhead and create more time for coordination, decisions and delivery.">Utilizo IA para explorar y diseñar flujos de trabajo que automaticen actividades repetitivas de gestión, aceleren el procesamiento de información, mejoren la documentación y favorezcan una ejecución más eficiente. El objetivo no es sustituir la gestión de proyectos, sino reducir la carga operativa y crear más tiempo para la coordinación, las decisiones y la entrega.</span></p>
+              <p class="auto-ex"><span data-en="Related projects:">Proyectos relacionados:</span> <a href="#p-ia">ia-metrics</a> (<span data-en="measuring AI usage">medir el uso de la IA</span>) · <a href="#p-st"><span data-en="Server status">Estado del servidor</span></a> (<span data-en="built with AI assistance">desarrollado con asistencia de IA</span>)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <div class="container">
+          <p class="section-label"><span data-en="Contact">Contacto</span></p>
+          <h2 class="section-title"><span data-en="Let’s connect.">Hablemos.</span></h2>
+          <p class="contact-text"><span data-en="Want to talk about any of these projects, project management or AI-driven workflows?">¿Quieres comentar alguno de estos proyectos, la gestión de proyectos o los flujos de trabajo con IA?</span></p>
+          <div class="contact-links"><a class="contact-link" href="https://www.linkedin.com/in/ivanpico" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a><a class="contact-link" href="mailto:ivan.pico.martin@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">© Ivan Picó</div>
     </footer>
-
-    <script>
-        const translations = {
-            en: {
-                navAbout: 'About', navExpertise: 'Expertise', navExperience: 'Experience', navHow: 'How I Work', navContact: 'Contact',
-                eyebrow: 'Technical Project Manager', heroHeading: 'Technical Project Manager',
-                heroTitle: 'Leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.',
-                heroDescription: 'I manage project planning, delivery, risks and dependencies while coordinating business and technical teams throughout the project lifecycle.',
-                currentExperience: 'Current experience', aboutLabel: 'About', aboutTitle: 'Project Management with a technical mindset.',
-                aboutP1: 'Technical Project Manager leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.',
-                aboutP2: 'I actively explore and apply AI to automate repetitive management activities, improve workflows and help make Project Management more efficient.',
-                aboutP3: 'I manage project planning, delivery, risks and dependencies while coordinating business and technical teams throughout the project lifecycle.',
-                expertiseLabel: 'Expertise', expertiseTitle: 'What I focus on', card1Title: 'Project Management', card1Text: 'Planning, delivery, risks, dependencies and coordination throughout the project lifecycle.',
-                card2Title: 'Technical Coordination', card2Text: 'Connecting business requirements with technical teams, stakeholders and delivery.',
-                card3Title: 'Technical Governance', card3Text: 'Following dependencies, responsibilities, risks, incidents and project evolution.',
-                card4Title: 'AI Automation', card4Text: 'Exploring AI-driven workflows to automate repetitive PM activities and improve productivity.',
-                experienceLabel: 'Experience', experienceTitle: 'Technical Project Management',
-                experienceIntro: 'Managing complex digital initiatives by connecting business objectives, technical teams and delivery throughout the project lifecycle.',
-                planningTitle: 'Project Planning & Delivery', planningText: 'Coordinating project planning and delivery across multiple teams, adapting plans as technical dependencies and project constraints evolve.',
-                planningLi1: 'Coordinate delivery planning and project milestones.', planningLi2: 'Track committed dates and delivery dependencies.', planningLi3: 'Identify gaps, risks and impacts on project timelines.', planningLi4: 'Re-plan delivery when dependencies or technical constraints change.', planningLi5: 'Maintain visibility of project progress and pending actions.',
-                governanceTitle: 'Technical Coordination & Governance', governanceText: 'Acting as a connection point between business, UX, architecture, development, vendors and service teams.',
-                governanceLi1: 'Coordinate business and technical stakeholders.', governanceLi2: 'Manage cross-team technical and functional dependencies.', governanceLi3: 'Follow technical gaps, risks and responsibilities.', governanceLi4: 'Coordinate incident resolution and project evolution.', governanceLi5: 'Prepare technical handover and transition to service.', governanceLi6: 'Support technical governance and project follow-up.',
-                howLabel: 'How I Work', howTitle: 'Automate & Improve', howIntro: 'I actively explore where AI can make Project Management more efficient, particularly in repetitive activities that consume time without necessarily adding proportional value.',
-                automationTitle: 'AI-driven workflows', automationText: 'I use AI to explore and design workflows that can automate repetitive management activities, accelerate information processing, improve documentation and support more efficient project execution. The objective is not to replace project management, but to reduce operational overhead and create more time for coordination, decisions and delivery.',
-                contactLabel: 'Contact', contactTitle: "Let's connect.", contactText: 'Interested in Project Management, technology or AI-driven workflows?'
-            }
-        };
-
-        const spanishTitle = 'Ivan Picó | Project Manager Técnico';
-        const englishTitle = 'Ivan Picó | Technical Project Manager';
-        const spanishDescription = 'Ivan Picó - Project Manager Técnico que utiliza automatización con IA para agilizar tareas de gestión de proyectos, aumentar la productividad y diseñar flujos de trabajo impulsados por IA.';
-        const englishDescription = 'Ivan Picó - Technical Project Manager leveraging AI-driven automation to streamline PM tasks, increase productivity, and design AI-powered workflows.';
-
-        function setLanguage(language) {
-            document.documentElement.lang = language;
-            document.title = language === 'en' ? englishTitle : spanishTitle;
-            document.querySelector('meta[name="description"]').content = language === 'en' ? englishDescription : spanishDescription;
-            document.querySelectorAll('[data-i18n]').forEach((element) => {
-                const key = element.dataset.i18n;
-                element.textContent = language === 'en' ? translations.en[key] : element.dataset.es || element.textContent;
-            });
-            document.querySelectorAll('[data-i18n]').forEach((element) => {
-                if (!element.dataset.es) element.dataset.es = element.textContent;
-            });
-            document.getElementById('language-selector').setAttribute('aria-label', language === 'en' ? 'Select language' : 'Seleccionar idioma');
-        }
-
-        const languageSelector = document.getElementById('language-selector');
-        document.querySelectorAll('[data-i18n]').forEach((element) => { element.dataset.es = element.textContent; });
-        languageSelector.addEventListener('change', (event) => setLanguage(event.target.value));
-        setLanguage('es');
-    </script>
-
-</body>
-
+    <!-- Captura ampliada a pantalla completa (se abre desde las tarjetas de proyectos) -->
+    <dialog class="lightbox" aria-label="Captura ampliada" data-en-label="Enlarged screenshot">
+      <button type="button" class="lightbox-close" aria-label="Cerrar" data-en-label="Close"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </dialog>
+    <script src="home.js" defer></script>
+  </body>
 </html>
