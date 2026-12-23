@@ -33,3 +33,12 @@
   dlg.addEventListener('click',function(e){if(e.target!==img)dlg.close();});
   dlg.addEventListener('close',function(){img.removeAttribute('src');});
 })();
+
+(function(){
+  var w=document.querySelector('.info-wrap');
+  if(!w)return;
+  var b=w.querySelector('.info-btn');
+  b.addEventListener('click',function(e){e.stopPropagation();b.setAttribute('aria-expanded',String(w.classList.toggle('open')));});
+  document.addEventListener('click',function(){w.classList.remove('open');b.setAttribute('aria-expanded','false');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){w.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+})();
